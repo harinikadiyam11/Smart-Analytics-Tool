@@ -50,3 +50,23 @@ Provides summary statistics such as:
 
 ```bash
 pip install -r requirements.txt
+Run Application
+streamlit run app.py
+Sample Datasets
+
+The tool can analyze any CSV dataset such as:
+
+YouTube Statistics Dataset
+Netflix Dataset
+Sales Dataset
+Student Dataset
+Employee Dataset
+Conclusion
+
+The Smart Analytics Tool helps users quickly understand and analyze datasets without writing complex code. It provides useful statistics and visualizations through a simple interface.
+
+Developed By
+
+Harini Kadiyam
+
+B.Tech CSE
